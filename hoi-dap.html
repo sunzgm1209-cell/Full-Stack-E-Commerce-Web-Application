@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Giải đáp các câu hỏi thường gặp về đặt hàng, thanh toán, vận chuyển, bảo hành và sản phẩm phụ kiện công nghệ, gaming gear tại Gearbyte."
+      name="description"
+    />
+    <meta
+      content="Hỏi/Đáp - Câu hỏi thường gặp | Gearbyte"
+      property="og:title"
+    />
+    <meta
+      content="Giải đáp các câu hỏi thường gặp về đặt hàng, thanh toán, vận chuyển, bảo hành và sản phẩm phụ kiện công nghệ, gaming gear tại Gearbyte."
+      property="og:description"
+    />
+    <meta content="website" property="og:type" />
+    <title>Hỏi/Đáp - Câu hỏi thường gặp | Gearbyte</title>
+    <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/vendor/tailadmin/tailadmin.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/page.css" rel="stylesheet" />
+    <link href="assets/css/ui.css" rel="stylesheet" />
+    <link href="assets/css/background.css" rel="stylesheet" />
+    <script defer="" src="assets/js/data.js"></script>
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/auth.js"></script>
+    <script defer="" src="assets/js/public-faq.js"></script>
+    <!-- Dữ liệu có cấu trúc FAQPage hỗ trợ SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Làm thế nào để đặt hàng trên website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bạn chọn sản phẩm, bấm \"Thêm vào giỏ hàng\", sau đó vào Giỏ hàng và bấm \"Thanh toán\". Điền thông tin nhận hàng và xác nhận đơn là xong."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi có cần tạo tài khoản để mua hàng không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bạn có thể mua hàng không cần tài khoản. Tuy nhiên khi đăng ký thành viên, bạn sẽ theo dõi được đơn hàng và viết đánh giá sản phẩm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi có thể hủy đơn hàng đã đặt không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bạn có thể hủy đơn khi đơn hàng chưa được giao cho đơn vị vận chuyển. Vui lòng liên hệ hotline hoặc gửi yêu cầu qua trang Liên hệ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cửa hàng hỗ trợ những hình thức thanh toán nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Chúng tôi hỗ trợ thanh toán khi nhận hàng (COD), chuyển khoản ngân hàng và ví điện tử MoMo, ZaloPay."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Có hỗ trợ trả góp không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Có. Các đơn hàng từ 3.000.000đ được hỗ trợ trả góp 0% qua thẻ tín dụng của các ngân hàng liên kết."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Phí vận chuyển được tính như thế nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Miễn phí vận chuyển cho đơn từ 1.500.000đ. Đơn dưới 1.500.000đ phí từ 20.000đ - 35.000đ tùy khu vực."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bao lâu thì tôi nhận được hàng?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nội thành TP.HCM và Hà Nội: 2 - 24 giờ. Các tỉnh thành khác: 2 - 4 ngày làm việc."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Chính sách đổi trả như thế nào?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sản phẩm lỗi do nhà sản xuất được đổi mới trong 7 ngày. Sản phẩm cần còn đầy đủ hộp và phụ kiện đi kèm."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Tôi bảo hành sản phẩm ở đâu?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Bạn có thể mang sản phẩm đến bất kỳ chi nhánh nào của Gearbyte hoặc gửi qua đường bưu điện kèm mã SKU bảo hành điện tử."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Bàn phím cơ switch nào phù hợp để chơi game?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Switch Red (linear) nhẹ và mượt, phù hợp game FPS. Switch Brown phù hợp vừa gõ phím vừa chơi game. Nhân viên kỹ thuật có thể tư vấn thêm nếu bạn ghé showroom."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Sản phẩm có phải hàng chính hãng không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tất cả sản phẩm tại Gearbyte đều là hàng chính hãng, nhập từ nhà phân phối chính thức tại Việt Nam và có tem bảo hành."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Chuột không dây có bị trễ khi chơi game không?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Các dòng chuột gaming không dây hiện nay dùng kết nối 2.4GHz có độ trễ rất thấp, gần như không khác chuột có dây."
+            }
+          }
+        ]
+      }
+    </script>
+    <script defer="" src="assets/js/ui.js"></script>
+  </head>
+  <body class="storefront" data-page="faq">
+    <a class="skip-link" href="#main">Đến nội dung chính</a>
+    <svg
+      aria-hidden="true"
+      style="display: none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <path d="m16 16 4.5 4.5"></path>
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+        <circle cx="9" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"></path>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </symbol>
+    </svg>
+    <div class="top-strip">
+      <div class="container">
+        <span>Gear cho công việc. Chất cho cuộc chơi.</span
+        ><span>Miễn phí giao hàng cho đơn từ 1.500.000đ</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a aria-label="Gearbyte — Trang chủ" class="brand" href="trang-chu.html"
+          ><span aria-hidden="true" class="brand-mark">G</span
+          ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+        >
+        <form
+          action="index.html"
+          class="header-search"
+          method="get"
+          role="search"
+        >
+          <label class="sr-only" for="header-search-input"
+            >Tìm sản phẩm Gearbyte</label
+          ><input
+            id="header-search-input"
+            maxlength="100"
+            name="q"
+            placeholder="Tìm bàn phím, chuột, tai nghe…"
+            type="search"
+          /><button aria-label="Tìm sản phẩm" type="submit">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+          </button>
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Tài khoản thành viên"
+            class="account-link"
+            href="login.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg
+            ><span>Tài khoản</span></a
+          ><a
+            aria-label="Giỏ hàng"
+            class="icon-btn header-cart"
+            href="gio-hang.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+              <circle cx="9" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle></svg
+            ><span class="cart-count" data-cart-count="">0</span></a
+          ><button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Mở menu"
+            class="icon-btn menu-button"
+            id="menu-toggle"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="nav-shell">
+        <div class="container nav-row">
+          <nav aria-label="Điều hướng chính" class="main-nav" id="main-nav">
+            <a href="trang-chu.html">Trang chủ</a
+            ><a href="index.html">Sản phẩm</a
+            ><a href="gioi-thieu.html">Giới thiệu</a
+            ><a href="tin-tuc.html">Tin tức</a
+            ><a aria-current="page" class="active" href="hoi-dap.html"
+              >Hỏi đáp</a
+            ><a href="lien-he.html">Liên hệ</a>
+          </nav>
+          <a class="header-support" href="lien-he.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path
+                d="M4 15v-3a8 8 0 0 1 16 0v3M4 13H2v6h4v-6H4Zm16 0h2v6h-4v-6h2Zm0 6c0 2-3 3-6 3"
+              ></path>
+            </svg>
+            Tư vấn chọn gear</a
+          >
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <!-- Đầu trang Hỏi/Đáp -->
+      <section aria-labelledby="faq-title" class="faq-hero">
+        <div class="container">
+          <p class="eyebrow accent mb-2">SUPPORT CENTER · GEARBYTE</p>
+          <h1 id="faq-title">Câu hỏi thường gặp</h1>
+          <p class="muted">
+            Tìm câu trả lời nhanh cho các thắc mắc về đặt hàng, thanh toán, vận
+            chuyển và bảo hành tại Gearbyte
+          </p>
+        </div>
+      </section>
+      <div class="container pb-16">
+        <nav aria-label="Đường dẫn" class="breadcrumb">
+          <a href="trang-chu.html">Trang chủ</a>
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-chevron"></use>
+          </svg>
+          <span aria-current="page">Hỏi/Đáp</span>
+        </nav>
+        <!-- Tìm kiếm -->
+        <form
+          action="hoi-dap.html"
+          class="faq-search"
+          method="get"
+          role="search"
+        >
+          <div class="search-field">
+            <svg aria-hidden="true" class="icon muted">
+              <use href="#i-search"></use>
+            </svg>
+            <label class="sr-only" for="faq-keyword">Từ khóa</label>
+            <input
+              id="faq-keyword"
+              maxlength="100"
+              name="q"
+              placeholder="Nhập từ khóa, vd: bảo hành, trả góp, switch..."
+              type="search"
+              value=""
+            />
+          </div>
+          <input id="faq-cat" name="cat" type="hidden" value="" />
+          <button class="btn btn-primary" type="submit">Tìm kiếm</button>
+        </form>
+        <!-- Lọc theo danh mục -->
+        <ul aria-label="Danh mục câu hỏi" class="faq-tabs">
+          <li><a class="active" href="hoi-dap.html?cat=">Tất cả</a></li>
+          <li><a href="hoi-dap.html?cat=1">Đặt hàng</a></li>
+          <li><a href="hoi-dap.html?cat=2">Thanh toán</a></li>
+          <li><a href="hoi-dap.html?cat=3">Vận chuyển</a></li>
+          <li><a href="hoi-dap.html?cat=4">Bảo hành - Đổi trả</a></li>
+          <li><a href="hoi-dap.html?cat=5">Sản phẩm</a></li>
+        </ul>
+        <p class="search-result-text" hidden="" id="faq-result"></p>
+        <!-- Danh sách câu hỏi -->
+        <div class="faq-list">
+          <p class="empty-text" hidden="" id="faq-empty">
+            Chưa có câu hỏi nào phù hợp. Bạn có thể gửi câu hỏi cho chúng tôi ở
+            biểu mẫu bên dưới.
+          </p>
+          <details class="faq-item" data-cat="1">
+            <summary>
+              <span class="faq-question"
+                >Làm thế nào để đặt hàng trên website?</span
+              >
+              <span class="faq-tag">Đặt hàng</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Bạn chọn sản phẩm, bấm "Thêm vào giỏ hàng", sau đó vào Giỏ hàng
+                và bấm "Thanh toán". Điền thông tin nhận hàng và xác nhận đơn là
+                xong.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="1">
+            <summary>
+              <span class="faq-question"
+                >Tôi có cần tạo tài khoản để mua hàng không?</span
+              >
+              <span class="faq-tag">Đặt hàng</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Bạn có thể mua hàng không cần tài khoản. Tuy nhiên khi đăng ký
+                thành viên, bạn sẽ theo dõi được lịch sử đơn hàng và viết đánh
+                giá sản phẩm.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="1">
+            <summary>
+              <span class="faq-question"
+                >Tôi có thể hủy đơn hàng đã đặt không?</span
+              >
+              <span class="faq-tag">Đặt hàng</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Bạn có thể hủy đơn khi đơn hàng chưa được bàn giao cho đơn vị
+                vận chuyển. Vui lòng liên hệ hotline hoặc gửi yêu cầu qua trang
+                Liên hệ.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="2">
+            <summary>
+              <span class="faq-question"
+                >Cửa hàng hỗ trợ những hình thức thanh toán nào?</span
+              >
+              <span class="faq-tag">Thanh toán</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Gearbyte hỗ trợ thanh toán khi nhận hàng (COD), chuyển khoản
+                ngân hàng và ví điện tử MoMo, ZaloPay.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="2">
+            <summary>
+              <span class="faq-question">Có hỗ trợ trả góp không?</span>
+              <span class="faq-tag">Thanh toán</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Có. Các đơn hàng từ 3.000.000đ được hỗ trợ trả góp 0% lãi suất
+                qua thẻ tín dụng của các ngân hàng liên kết.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="3">
+            <summary>
+              <span class="faq-question"
+                >Phí vận chuyển được tính như thế nào?</span
+              >
+              <span class="faq-tag">Vận chuyển</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Miễn phí vận chuyển toàn quốc cho đơn hàng từ 1.500.000đ. Đơn
+                dưới 1.500.000đ phí từ 20.000đ – 35.000đ tùy khu vực.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="3">
+            <summary>
+              <span class="faq-question">Bao lâu thì tôi nhận được hàng?</span>
+              <span class="faq-tag">Vận chuyển</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Nội thành TP.HCM và Hà Nội: 2 – 24 giờ. Các tỉnh thành khác: 2 –
+                4 ngày làm việc, đóng gói chống sốc tiêu chuẩn.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="4">
+            <summary>
+              <span class="faq-question">Chính sách đổi trả như thế nào?</span>
+              <span class="faq-tag">Bảo hành - Đổi trả</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Sản phẩm lỗi kỹ thuật do nhà sản xuất được đổi mới trong 7 ngày
+                đầu. Sản phẩm cần còn đầy đủ hộp và phụ kiện đi kèm.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="4">
+            <summary>
+              <span class="faq-question">Tôi bảo hành sản phẩm ở đâu?</span>
+              <span class="faq-tag">Bảo hành - Đổi trả</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Bạn có thể mang sản phẩm đến trực tiếp showroom Gearbyte hoặc
+                gửi qua đường bưu điện kèm mã SKU bảo hành điện tử.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="5">
+            <summary>
+              <span class="faq-question"
+                >Bàn phím cơ switch nào phù hợp để chơi game?</span
+              >
+              <span class="faq-tag">Sản phẩm</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Switch Red (linear) hành trình mượt và nhẹ, phù hợp game FPS tốc
+                độ cao. Switch Brown có khấc phản hồi nhẹ, phù hợp vừa gõ văn
+                bản vừa chơi game.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="5">
+            <summary>
+              <span class="faq-question"
+                >Sản phẩm có phải hàng chính hãng không?</span
+              >
+              <span class="faq-tag">Sản phẩm</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Tất cả sản phẩm đều là hàng chính hãng từ NOVA, PULSE, VORTEX,
+                CORE và các nhà phân phối ủy quyền tại Việt Nam, đầy đủ hóa đơn
+                và tem bảo hành.
+              </p>
+            </div>
+          </details>
+          <details class="faq-item" data-cat="5">
+            <summary>
+              <span class="faq-question"
+                >Chuột không dây có bị trễ khi chơi game không?</span
+              >
+              <span class="faq-tag">Sản phẩm</span>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Các dòng chuột gaming không dây tại Gearbyte sử dụng công nghệ
+                2.4GHz độ trễ thấp (polling rate 1000Hz+), phản hồi tương đương
+                chuột có dây.
+              </p>
+            </div>
+          </details>
+        </div>
+        <nav
+          aria-label="Phân trang"
+          class="pagination"
+          id="faq-pagination"
+        ></nav>
+        <!-- Form gửi câu hỏi mới -->
+        <section aria-labelledby="ask-title" class="faq-ask" id="gui-cau-hoi">
+          <p class="eyebrow accent mb-1.5">GỬI THẮC MẮC</p>
+          <h2 id="ask-title">Không tìm thấy câu trả lời?</h2>
+          <p class="muted">
+            Bản demo chỉ kiểm tra biểu mẫu trên trình duyệt; câu hỏi chưa được
+            gửi đến đội ngũ Gearbyte.
+          </p>
+          <div class="alert-success" hidden="" id="ask-success">
+            Biểu mẫu hợp lệ trong bản demo. Câu hỏi chưa được gửi vì website
+            chưa có backend.
+          </div>
+          <form action="#gui-cau-hoi" id="ask-form" method="post" novalidate="">
+            <div class="faq-form-row">
+              <div class="form-group">
+                <label for="asker_name"
+                  >Họ tên <span class="required">*</span></label
+                >
+                <input
+                  id="asker_name"
+                  maxlength="100"
+                  name="asker_name"
+                  placeholder="Nguyễn Văn A"
+                  type="text"
+                />
+                <small class="error-text"></small>
+              </div>
+              <div class="form-group">
+                <label for="asker_email"
+                  >Email <span class="required">*</span></label
+                >
+                <input
+                  id="asker_email"
+                  maxlength="150"
+                  name="asker_email"
+                  placeholder="ban@example.com"
+                  type="email"
+                />
+                <small class="error-text"></small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="category_id">Chủ đề</label>
+              <select id="category_id" name="category_id">
+                <option value="">-- Chọn chủ đề --</option>
+                <option value="1">Đặt hàng</option>
+                <option value="2">Thanh toán</option>
+                <option value="3">Vận chuyển</option>
+                <option value="4">Bảo hành - Đổi trả</option>
+                <option value="5">Sản phẩm</option>
+              </select>
+              <small class="error-text"></small>
+            </div>
+            <div class="form-group">
+              <label for="question"
+                >Câu hỏi của bạn <span class="required">*</span></label
+              >
+              <textarea
+                id="question"
+                maxlength="500"
+                name="question"
+                placeholder="Mô tả chi tiết câu hỏi hoặc sản phẩm bạn đang quan tâm..."
+                rows="4"
+              ></textarea>
+              <small class="char-count"
+                ><span id="question-count">0</span>/500</small
+              >
+              <small class="error-text"></small>
+            </div>
+            <button class="btn btn-primary" type="submit">Gửi câu hỏi</button>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="store-footer-grid">
+          <div class="footer-intro">
+            <a
+              aria-label="Gearbyte — Trang chủ"
+              class="brand"
+              href="trang-chu.html"
+              ><span aria-hidden="true" class="brand-mark">G</span
+              ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+            >
+            <p>
+              Phụ kiện cho công việc.<br />Gear cho những trận đấu.<br />Một góc
+              setup mang chất riêng của bạn.
+            </p>
+            <span class="footer-tagline">GEAR UP. MAKE IT YOURS.</span>
+          </div>
+          <div class="footer-column">
+            <h2>Khám phá</h2>
+            <a href="index.html?category=keyboard">Bàn phím cơ</a
+            ><a href="index.html?category=mouse">Chuột gaming</a
+            ><a href="index.html?category=audio">Tai nghe &amp; âm thanh</a
+            ><a href="index.html?category=accessory">Phụ kiện setup</a>
+          </div>
+          <div class="footer-column">
+            <h2>Gearbyte &amp; bạn</h2>
+            <a href="gioi-thieu.html">Về Gearbyte</a
+            ><a href="tin-tuc.html">Góc công nghệ</a
+            ><a href="hoi-dap.html">Câu hỏi thường gặp</a
+            ><a href="lien-he.html">Liên hệ hỗ trợ</a>
+          </div>
+          <div class="footer-column footer-contact">
+            <h2>Luôn sẵn sàng hỗ trợ</h2>
+            <a class="footer-phone" href="tel:0909123456">0909 123 456</a>
+            <p>08:30 – 21:00, mỗi ngày</p>
+            <p>268 Lý Thường Kiệt, Quận 10,<br />TP. Hồ Chí Minh</p>
+            <a href="profile.html">Tài khoản của bạn</a
+            ><a href="admin/products.html">Không gian quản trị</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Gearbyte. Website đồ án.</span
+          ><span>Phụ kiện công nghệ &amp; gaming.</span>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-live="polite"
+      class="toast"
+      hidden=""
+      id="toast"
+      role="status"
+    ></div>
+  </body>
+</html>

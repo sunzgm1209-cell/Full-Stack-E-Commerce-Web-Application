@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Tin tức, đánh giá và hướng dẫn về phụ kiện công nghệ và gaming: bàn phím cơ, chuột gaming, tai nghe, màn hình, tay cầm."
+      name="description"
+    />
+    <meta
+      content="tin tức công nghệ, gaming gear, bàn phím cơ, chuột gaming, tai nghe gaming, đánh giá phụ kiện"
+      name="keywords"
+    />
+    <title>Tin tức công nghệ &amp; Gaming | Gearbyte</title>
+    <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/vendor/tailadmin/tailadmin.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/tin-tuc.css" rel="stylesheet" />
+    <link href="assets/css/ui.css" rel="stylesheet" />
+    <link href="assets/css/background.css" rel="stylesheet" />
+    <script defer="" src="assets/js/data.js"></script>
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/auth.js"></script>
+    <script defer="" src="assets/js/page.js"></script>
+    <script defer="" src="assets/js/ui.js"></script>
+  </head>
+  <body class="news-page storefront" data-page="news">
+    <a class="skip-link" href="#main">Đến nội dung chính</a>
+    <svg
+      aria-hidden="true"
+      style="display: none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <path d="m16 16 4.5 4.5"></path>
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+        <circle cx="9" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"></path>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"></path>
+      </symbol>
+    </svg>
+    <div class="top-strip">
+      <div class="container">
+        <span>Gear cho công việc. Chất cho cuộc chơi.</span
+        ><span>Miễn phí giao hàng cho đơn từ 1.500.000đ</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a aria-label="Gearbyte — Trang chủ" class="brand" href="trang-chu.html"
+          ><span aria-hidden="true" class="brand-mark">G</span
+          ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+        >
+        <form
+          action="index.html"
+          class="header-search"
+          method="get"
+          role="search"
+        >
+          <label class="sr-only" for="header-search-input"
+            >Tìm sản phẩm Gearbyte</label
+          ><input
+            id="header-search-input"
+            maxlength="100"
+            name="q"
+            placeholder="Tìm bàn phím, chuột, tai nghe…"
+            type="search"
+          /><button aria-label="Tìm sản phẩm" type="submit">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+          </button>
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Tài khoản thành viên"
+            class="account-link"
+            href="login.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg
+            ><span>Tài khoản</span></a
+          ><a
+            aria-label="Giỏ hàng"
+            class="icon-btn header-cart"
+            href="gio-hang.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+              <circle cx="9" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle></svg
+            ><span class="cart-count" data-cart-count="">0</span></a
+          ><button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Mở menu"
+            class="icon-btn menu-button"
+            id="menu-toggle"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="nav-shell">
+        <div class="container nav-row">
+          <nav aria-label="Điều hướng chính" class="main-nav" id="main-nav">
+            <a href="trang-chu.html">Trang chủ</a
+            ><a href="index.html">Sản phẩm</a
+            ><a href="gioi-thieu.html">Giới thiệu</a
+            ><a aria-current="page" class="active" href="tin-tuc.html"
+              >Tin tức</a
+            ><a href="hoi-dap.html">Hỏi đáp</a
+            ><a href="lien-he.html">Liên hệ</a>
+          </nav>
+          <a class="header-support" href="lien-he.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path
+                d="M4 15v-3a8 8 0 0 1 16 0v3M4 13H2v6h4v-6H4Zm16 0h2v6h-4v-6h2Zm0 6c0 2-3 3-6 3"
+              ></path>
+            </svg>
+            Tư vấn chọn gear</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="container" id="main">
+      <nav aria-label="Đường dẫn" class="breadcrumb">
+        <a href="trang-chu.html">Trang chủ</a>
+        <svg aria-hidden="true" class="icon"><use href="#i-chevron"></use></svg>
+        <span aria-current="page">Tin tức</span>
+      </nav>
+      <!-- TIÊU ĐỀ + TÌM KIẾM -->
+      <section class="news-hero">
+        <span class="eyebrow">Góc công nghệ &amp; Đánh giá</span>
+        <h1>Tin tức công nghệ &amp; Gaming</h1>
+        <p>
+          Cập nhật tin mới, bài đánh giá và hướng dẫn chọn phụ kiện công nghệ,
+          gaming gear.
+        </p>
+        <form
+          action="tin-tuc.html"
+          class="search-form"
+          method="get"
+          role="search"
+        >
+          <label class="visually-hidden" for="search-input"
+            >Tìm kiếm bài viết</label
+          >
+          <input
+            id="search-input"
+            maxlength="100"
+            minlength="2"
+            name="q"
+            placeholder="Nhập từ khoá: bàn phím cơ, tai nghe, chuột..."
+            required=""
+            type="search"
+          />
+          <select aria-label="Chọn danh mục" name="danh-muc">
+            <option value="">Tất cả danh mục</option>
+            <option value="tin-moi">Tin mới</option>
+            <option value="danh-gia">Đánh giá</option>
+            <option value="huong-dan">Hướng dẫn</option>
+            <option value="khuyen-mai">Khuyến mãi</option>
+            <option value="esports">Esports</option>
+          </select>
+          <button class="btn btn-primary" type="submit">Tìm kiếm</button>
+        </form>
+      </section>
+      <!-- LỌC THEO DANH MỤC -->
+      <nav aria-label="Danh mục tin tức" class="category-tabs">
+        <ul>
+          <li><a class="active" href="tin-tuc.html">Tất cả</a></li>
+          <li><a href="tin-tuc.html?danh-muc=tin-moi">Tin mới</a></li>
+          <li><a href="tin-tuc.html?danh-muc=danh-gia">Đánh giá</a></li>
+          <li><a href="tin-tuc.html?danh-muc=huong-dan">Hướng dẫn</a></li>
+          <li><a href="tin-tuc.html?danh-muc=khuyen-mai">Khuyến mãi</a></li>
+          <li><a href="tin-tuc.html?danh-muc=esports">Esports</a></li>
+        </ul>
+      </nav>
+      <div class="news-layout">
+        <!-- CỘT CHÍNH: DANH SÁCH BÀI VIẾT -->
+        <section aria-labelledby="news-list-title" class="news-main">
+          <!-- Bài viết nổi bật -->
+          <article class="featured-post">
+            <a class="featured-thumb" href="bai-viet.html">
+              <img
+                alt="Top gaming gear đáng mua nhất năm 2026"
+                height="450"
+                src="assets/images/news-1.svg"
+                width="800"
+              />
+            </a>
+            <div class="featured-body">
+              <span class="tag">Nổi bật</span>
+              <h2>
+                <a href="bai-viet.html"
+                  >Top 10 gaming gear đáng mua nhất cuối năm 2026</a
+                >
+              </h2>
+              <p class="post-meta">
+                <span>Admin</span> ·
+                <time datetime="2026-11-15">15/11/2026</time> ·
+                <span>12 bình luận</span>
+              </p>
+              <p class="post-excerpt">
+                Tổng hợp những bàn phím, chuột, tai nghe và màn hình gaming có
+                hiệu năng tốt nhất trong tầm giá, phù hợp cho cả game thủ mới
+                lẫn chuyên nghiệp.
+              </p>
+              <a class="read-more" href="bai-viet.html">Đọc tiếp</a>
+            </div>
+          </article>
+          <div class="list-header">
+            <h2 id="news-list-title">Bài viết mới nhất</h2>
+            <p class="result-count">Hiển thị 1–6 trong 24 bài viết</p>
+          </div>
+          <!-- Lưới bài viết -->
+          <div class="post-grid">
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Bàn phím cơ"
+                  height="450"
+                  src="assets/images/news-2.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Đánh giá</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Đánh giá bàn phím cơ không dây layout 75%: nhỏ gọn mà vẫn
+                    đủ dùng</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-14">14/11/2026</time> · 8 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Switch êm, pin trâu, kết nối 3 chế độ – liệu có xứng đáng với
+                  mức giá?
+                </p>
+              </div>
+            </article>
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Chuột gaming"
+                  height="450"
+                  src="assets/images/news-3.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Hướng dẫn</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Cách chọn chuột gaming phù hợp với kiểu cầm tay của bạn</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-12">12/11/2026</time> · 5 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Palm, claw hay fingertip? Hiểu kiểu cầm để chọn đúng hình dáng
+                  và trọng lượng chuột.
+                </p>
+              </div>
+            </article>
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Tai nghe gaming"
+                  height="450"
+                  src="assets/images/news-4.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Đánh giá</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Tai nghe gaming 7.1: âm thanh vòm ảo có thực sự hữu ích?</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-10">10/11/2026</time> · 3 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Thử nghiệm thực tế trong các tựa game bắn súng để xem 7.1 có
+                  giúp nghe bước chân tốt hơn.
+                </p>
+              </div>
+            </article>
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Màn hình gaming"
+                  height="450"
+                  src="assets/images/news-5.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Tin mới</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Màn hình OLED 240Hz giảm giá mạnh, game thủ có nên nâng
+                    cấp?</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-08">08/11/2026</time> · 10 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Giá màn hình OLED tốc độ cao đang dần tiếp cận phân khúc phổ
+                  thông.
+                </p>
+              </div>
+            </article>
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Tay cầm chơi game"
+                  height="450"
+                  src="assets/images/news-6.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Khuyến mãi</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Săn sale cuối năm: giảm đến 40% tay cầm và phụ kiện
+                    console</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-05">05/11/2026</time> · 2 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Danh sách sản phẩm đang được giảm giá tại cửa hàng trong tháng
+                  11.
+                </p>
+              </div>
+            </article>
+            <article class="post-card">
+              <a class="post-thumb" href="bai-viet.html">
+                <img
+                  alt="Webcam stream"
+                  height="450"
+                  src="assets/images/news-7.svg"
+                  width="800"
+                />
+              </a>
+              <div class="post-body">
+                <span class="tag">Esports</span>
+                <h3>
+                  <a href="bai-viet.html"
+                    >Bộ setup stream cơ bản cho người mới: webcam, micro và
+                    đèn</a
+                  >
+                </h3>
+                <p class="post-meta">
+                  <time datetime="2026-11-02">02/11/2026</time> · 6 bình luận
+                </p>
+                <p class="post-excerpt">
+                  Những thiết bị tối thiểu cần có để bắt đầu livestream game
+                  chất lượng.
+                </p>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" hidden="" id="news-empty" role="status">
+            Không tìm thấy bài viết phù hợp.
+          </p>
+          <!-- Phân trang -->
+          <nav aria-label="Phân trang" class="pagination">
+            <ul>
+              <li><span class="disabled">« Trước</span></li>
+              <li>
+                <a
+                  aria-current="page"
+                  class="active"
+                  href="tin-tuc.html?trang=1"
+                  >1</a
+                >
+              </li>
+              <li><a href="tin-tuc.html?trang=2">2</a></li>
+              <li><a href="tin-tuc.html?trang=3">3</a></li>
+              <li><a href="tin-tuc.html?trang=4">4</a></li>
+              <li><a href="tin-tuc.html?trang=2">Sau »</a></li>
+            </ul>
+          </nav>
+        </section>
+        <!-- SIDEBAR -->
+        <aside class="news-sidebar">
+          <section class="widget">
+            <h2 class="widget-title">Danh mục</h2>
+            <ul class="widget-list">
+              <li>
+                <a href="tin-tuc.html?danh-muc=tin-moi"
+                  >Tin mới <span>(8)</span></a
+                >
+              </li>
+              <li>
+                <a href="tin-tuc.html?danh-muc=danh-gia"
+                  >Đánh giá <span>(6)</span></a
+                >
+              </li>
+              <li>
+                <a href="tin-tuc.html?danh-muc=huong-dan"
+                  >Hướng dẫn <span>(5)</span></a
+                >
+              </li>
+              <li>
+                <a href="tin-tuc.html?danh-muc=khuyen-mai"
+                  >Khuyến mãi <span>(3)</span></a
+                >
+              </li>
+              <li>
+                <a href="tin-tuc.html?danh-muc=esports"
+                  >Esports <span>(2)</span></a
+                >
+              </li>
+            </ul>
+          </section>
+          <section class="widget">
+            <h2 class="widget-title">Xem nhiều nhất</h2>
+            <ol class="popular-list">
+              <li>
+                <a href="bai-viet.html">
+                  <img
+                    alt="Laptop gaming"
+                    height="450"
+                    src="assets/images/news-8.svg"
+                    width="800"
+                  />
+                  <span>Laptop gaming dưới 25 triệu đáng mua nhất</span>
+                </a>
+              </li>
+              <li>
+                <a href="bai-viet.html">
+                  <img
+                    alt="Bàn phím cơ"
+                    height="450"
+                    src="assets/images/news-2.svg"
+                    width="800"
+                  />
+                  <span>Switch linear, tactile hay clicky: chọn loại nào?</span>
+                </a>
+              </li>
+              <li>
+                <a href="bai-viet.html">
+                  <img
+                    alt="Chuột gaming"
+                    height="450"
+                    src="assets/images/news-3.svg"
+                    width="800"
+                  />
+                  <span>DPI và polling rate là gì? Giải thích dễ hiểu</span>
+                </a>
+              </li>
+            </ol>
+          </section>
+          <section class="widget">
+            <h2 class="widget-title">Từ khoá phổ biến</h2>
+            <ul class="tag-cloud">
+              <li>
+                <a href="tin-tuc.html?q=b%C3%A0n+ph%C3%ADm+c%C6%A1"
+                  >bàn phím cơ</a
+                >
+              </li>
+              <li><a href="tin-tuc.html?q=chu%E1%BB%99t">chuột</a></li>
+              <li><a href="tin-tuc.html?q=tai+nghe">tai nghe</a></li>
+              <li><a href="tin-tuc.html?q=m%C3%A0n+h%C3%ACnh">màn hình</a></li>
+              <li><a href="tin-tuc.html?q=RGB">RGB</a></li>
+              <li><a href="tin-tuc.html?q=console">console</a></li>
+              <li><a href="tin-tuc.html?q=stream">stream</a></li>
+            </ul>
+          </section>
+          <section class="widget">
+            <h2 class="widget-title">Nhận tin khuyến mãi</h2>
+            <form action="#" class="newsletter-form" method="post">
+              <label class="visually-hidden" for="newsletter-email"
+                >Email</label
+              >
+              <input
+                id="newsletter-email"
+                name="email"
+                placeholder="Email của bạn"
+                required=""
+                type="email"
+              />
+              <button class="btn btn-primary" type="submit">Đăng ký</button>
+            </form>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="store-footer-grid">
+          <div class="footer-intro">
+            <a
+              aria-label="Gearbyte — Trang chủ"
+              class="brand"
+              href="trang-chu.html"
+              ><span aria-hidden="true" class="brand-mark">G</span
+              ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+            >
+            <p>
+              Phụ kiện cho công việc.<br />Gear cho những trận đấu.<br />Một góc
+              setup mang chất riêng của bạn.
+            </p>
+            <span class="footer-tagline">GEAR UP. MAKE IT YOURS.</span>
+          </div>
+          <div class="footer-column">
+            <h2>Khám phá</h2>
+            <a href="index.html?category=keyboard">Bàn phím cơ</a
+            ><a href="index.html?category=mouse">Chuột gaming</a
+            ><a href="index.html?category=audio">Tai nghe &amp; âm thanh</a
+            ><a href="index.html?category=accessory">Phụ kiện setup</a>
+          </div>
+          <div class="footer-column">
+            <h2>Gearbyte &amp; bạn</h2>
+            <a href="gioi-thieu.html">Về Gearbyte</a
+            ><a href="tin-tuc.html">Góc công nghệ</a
+            ><a href="hoi-dap.html">Câu hỏi thường gặp</a
+            ><a href="lien-he.html">Liên hệ hỗ trợ</a>
+          </div>
+          <div class="footer-column footer-contact">
+            <h2>Luôn sẵn sàng hỗ trợ</h2>
+            <a class="footer-phone" href="tel:0909123456">0909 123 456</a>
+            <p>08:30 – 21:00, mỗi ngày</p>
+            <p>268 Lý Thường Kiệt, Quận 10,<br />TP. Hồ Chí Minh</p>
+            <a href="profile.html">Tài khoản của bạn</a
+            ><a href="admin/products.html">Không gian quản trị</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Gearbyte. Website đồ án.</span
+          ><span>Phụ kiện công nghệ &amp; gaming.</span>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-live="polite"
+      class="toast"
+      hidden=""
+      id="toast"
+      role="status"
+    ></div>
+  </body>
+</html>

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Đăng nhập tài khoản thành viên Gearbyte để theo dõi đơn hàng và quản lý thông tin cá nhân."
+      name="description"
+    />
+    <meta content="noindex, nofollow" name="robots" />
+    <title>Đăng nhập | Gearbyte</title>
+    <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/vendor/tailadmin/tailadmin.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/page.css" rel="stylesheet" />
+    <link href="assets/css/ui.css" rel="stylesheet" />
+    <link href="assets/css/background.css" rel="stylesheet" />
+    <script defer="" src="assets/js/data.js"></script>
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/auth.js"></script>
+    <script defer="" src="assets/js/ui.js"></script>
+  </head>
+  <body class="storefront" data-page="login">
+    <a class="skip-link" href="#main">Đến nội dung chính</a>
+    <svg
+      aria-hidden="true"
+      style="display: none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <path d="m16 16 4.5 4.5"></path>
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+        <circle cx="9" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"></path>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6"></path>
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </symbol>
+    </svg>
+    <div class="top-strip">
+      <div class="container">
+        <span>Gear cho công việc. Chất cho cuộc chơi.</span
+        ><span>Miễn phí giao hàng cho đơn từ 1.500.000đ</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a aria-label="Gearbyte — Trang chủ" class="brand" href="trang-chu.html"
+          ><span aria-hidden="true" class="brand-mark">G</span
+          ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+        >
+        <form
+          action="index.html"
+          class="header-search"
+          method="get"
+          role="search"
+        >
+          <label class="sr-only" for="header-search-input"
+            >Tìm sản phẩm Gearbyte</label
+          ><input
+            id="header-search-input"
+            maxlength="100"
+            name="q"
+            placeholder="Tìm bàn phím, chuột, tai nghe…"
+            type="search"
+          /><button aria-label="Tìm sản phẩm" type="submit">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+          </button>
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Tài khoản thành viên"
+            class="account-link"
+            href="login.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg
+            ><span>Tài khoản</span></a
+          ><a
+            aria-label="Giỏ hàng"
+            class="icon-btn header-cart"
+            href="gio-hang.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+              <circle cx="9" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle></svg
+            ><span class="cart-count" data-cart-count="">0</span></a
+          ><button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Mở menu"
+            class="icon-btn menu-button"
+            id="menu-toggle"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="nav-shell">
+        <div class="container nav-row">
+          <nav aria-label="Điều hướng chính" class="main-nav" id="main-nav">
+            <a href="trang-chu.html">Trang chủ</a
+            ><a href="index.html">Sản phẩm</a
+            ><a href="gioi-thieu.html">Giới thiệu</a
+            ><a href="tin-tuc.html">Tin tức</a><a href="hoi-dap.html">Hỏi đáp</a
+            ><a href="lien-he.html">Liên hệ</a>
+          </nav>
+          <a class="header-support" href="lien-he.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path
+                d="M4 15v-3a8 8 0 0 1 16 0v3M4 13H2v6h4v-6H4Zm16 0h2v6h-4v-6h2Zm0 6c0 2-3 3-6 3"
+              ></path>
+            </svg>
+            Tư vấn chọn gear</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="pb-16" id="main">
+      <div class="container">
+        <nav aria-label="Đường dẫn" class="breadcrumb">
+          <a href="trang-chu.html">Trang chủ</a>
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-chevron"></use>
+          </svg>
+          <span aria-current="page">Đăng nhập</span>
+        </nav>
+        <div class="auth-layout">
+          <!-- Cột form đăng nhập -->
+          <section
+            aria-labelledby="login-title"
+            class="panel bg-white p-6 sm:p-8 lg:col-span-7 auth-card"
+          >
+            <p class="eyebrow accent mb-2">THÀNH VIÊN GEARBYTE</p>
+            <h1
+              class="mb-2 text-2xl sm:text-3xl font-bold tracking-tight"
+              id="login-title"
+            >
+              Đăng nhập tài khoản
+            </h1>
+            <p class="small muted mb-6">
+              Đăng nhập để xem lịch sử đơn hàng, lưu địa chỉ giao nhận và quản
+              lý hồ sơ của bạn.
+            </p>
+            <p class="small muted" role="note">
+              Bản demo lưu dữ liệu trong trình duyệt và không có xác thực phía
+              máy chủ. Không dùng thông tin cá nhân hoặc mật khẩu thật.
+            </p>
+            <form class="stack" id="login-form" novalidate="">
+              <label class="field" for="login-email">
+                Email đăng nhập <span class="required">*</span>
+                <input
+                  autocomplete="email"
+                  id="login-email"
+                  name="email"
+                  placeholder="khach@gearbyte.vn"
+                  required=""
+                  type="email"
+                />
+              </label>
+              <div class="field">
+                <div class="flex items-center justify-between">
+                  <label for="login-password">
+                    Mật khẩu <span class="required">*</span>
+                  </label>
+                  <button
+                    aria-label="Hiện hoặc ẩn mật khẩu"
+                    class="btn-link small muted"
+                    id="toggle-login-pw"
+                    type="button"
+                  >
+                    Hiện mật khẩu
+                  </button>
+                </div>
+                <input
+                  autocomplete="current-password"
+                  id="login-password"
+                  minlength="6"
+                  name="password"
+                  placeholder="Nhập mật khẩu"
+                  required=""
+                  type="password"
+                />
+              </div>
+              <div
+                class="flex flex-wrap items-center justify-between gap-3 text-xs"
+              >
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input checked="" name="remember" type="checkbox" />
+                  <span>Ghi nhớ phiên đăng nhập trên trình duyệt</span>
+                </label>
+                <a class="muted hover:underline" href="hoi-dap.html"
+                  >Quên mật khẩu?</a
+                >
+              </div>
+              <p
+                class="error-message mt-0"
+                hidden=""
+                id="login-error"
+                role="alert"
+              ></p>
+              <button class="btn btn-primary w-full" type="submit">
+                Đăng nhập
+              </button>
+            </form>
+            <div class="mt-6 border-t border-gray-200 pt-5 text-center text-xs">
+              <span class="muted">Chưa có tài khoản Gearbyte?</span>
+              <a class="ml-1 font-bold underline" href="register.html"
+                >Đăng ký ngay</a
+              >
+            </div>
+          </section>
+          <!-- Cột tài khoản mẫu để giảng viên / nhóm test nhanh -->
+          <aside class="stack lg:col-span-5 auth-aside">
+            <section
+              aria-labelledby="demo-acc-title"
+              class="panel bg-white p-6 auth-aside-card"
+            >
+              <span class="pill mb-3">TÀI KHOẢN DÙNG THỬ</span>
+              <h2 class="mb-2 text-lg font-bold" id="demo-acc-title">
+                Đăng nhập nhanh (Demo BTL)
+              </h2>
+              <p class="small muted mb-4">
+                Bấm chọn một tài khoản mẫu bên dưới để điền sẵn thông tin kiểm
+                thử phân quyền Khách hàng và Quản trị viên:
+              </p>
+              <div class="stack gap-3">
+                <div class="rounded-lg border border-gray-200 p-3.5 text-xs">
+                  <div class="flex items-center justify-between mb-1">
+                    <strong>Tài khoản Khách hàng</strong>
+                    <span class="pill">Customer</span>
+                  </div>
+                  <p class="muted mb-2">
+                    Email: <code>khach@gearbyte.vn</code><br />
+                    Mật khẩu: <code>Khach@123</code>
+                  </p>
+                  <button
+                    class="btn btn-small w-full"
+                    data-fill-login="khach@gearbyte.vn|Khach@123"
+                    type="button"
+                  >
+                    Điền tài khoản Khách hàng
+                  </button>
+                </div>
+                <div class="rounded-lg border border-gray-200 p-3.5 text-xs">
+                  <div class="flex items-center justify-between mb-1">
+                    <strong>Tài khoản Quản trị viên</strong>
+                    <span class="pill accent">Admin</span>
+                  </div>
+                  <p class="muted mb-2">
+                    Email: <code>admin@gearbyte.vn</code><br />
+                    Mật khẩu: <code>Admin@123</code>
+                  </p>
+                  <button
+                    class="btn btn-small btn-primary w-full"
+                    data-fill-login="admin@gearbyte.vn|Admin@123"
+                    type="button"
+                  >
+                    Điền tài khoản Quản trị
+                  </button>
+                </div>
+              </div>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="store-footer-grid">
+          <div class="footer-intro">
+            <a
+              aria-label="Gearbyte — Trang chủ"
+              class="brand"
+              href="trang-chu.html"
+              ><span aria-hidden="true" class="brand-mark">G</span
+              ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+            >
+            <p>
+              Phụ kiện cho công việc.<br />Gear cho những trận đấu.<br />Một góc
+              setup mang chất riêng của bạn.
+            </p>
+            <span class="footer-tagline">GEAR UP. MAKE IT YOURS.</span>
+          </div>
+          <div class="footer-column">
+            <h2>Khám phá</h2>
+            <a href="index.html?category=keyboard">Bàn phím cơ</a
+            ><a href="index.html?category=mouse">Chuột gaming</a
+            ><a href="index.html?category=audio">Tai nghe &amp; âm thanh</a
+            ><a href="index.html?category=accessory">Phụ kiện setup</a>
+          </div>
+          <div class="footer-column">
+            <h2>Gearbyte &amp; bạn</h2>
+            <a href="gioi-thieu.html">Về Gearbyte</a
+            ><a href="tin-tuc.html">Góc công nghệ</a
+            ><a href="hoi-dap.html">Câu hỏi thường gặp</a
+            ><a href="lien-he.html">Liên hệ hỗ trợ</a>
+          </div>
+          <div class="footer-column footer-contact">
+            <h2>Luôn sẵn sàng hỗ trợ</h2>
+            <a class="footer-phone" href="tel:0909123456">0909 123 456</a>
+            <p>08:30 – 21:00, mỗi ngày</p>
+            <p>268 Lý Thường Kiệt, Quận 10,<br />TP. Hồ Chí Minh</p>
+            <a href="profile.html">Tài khoản của bạn</a
+            ><a href="admin/products.html">Không gian quản trị</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Gearbyte. Website đồ án.</span
+          ><span>Phụ kiện công nghệ &amp; gaming.</span>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-live="polite"
+      class="toast"
+      hidden=""
+      id="toast"
+      role="status"
+    ></div>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const G = window.Gear;
+        if (!G || !G.auth) return;
+
+        // Nếu đã đăng nhập sẵn thì chuyển thẳng sang trang hồ sơ
+        if (G.auth.getCurrentUser()) {
+          window.location.replace("profile.html");
+          return;
+        }
+
+        const form = G.$("#login-form");
+        const emailInput = G.$("#login-email");
+        const pwInput = G.$("#login-password");
+        const errorBox = G.$("#login-error");
+        const toggleBtn = G.$("#toggle-login-pw");
+        const rememberInput = G.$('input[name="remember"]');
+
+        toggleBtn?.addEventListener("click", function () {
+          const isPw = pwInput.type === "password";
+          pwInput.type = isPw ? "text" : "password";
+          toggleBtn.textContent = isPw ? "Ẩn mật khẩu" : "Hiện mật khẩu";
+        });
+
+        G.$$("[data-fill-login]").forEach((btn) => {
+          btn.addEventListener("click", function () {
+            const [email, pw] = btn.dataset.fillLogin.split("|");
+            emailInput.value = email;
+            pwInput.value = pw;
+            errorBox.hidden = true;
+            G.toast("Đã điền thông tin tài khoản mẫu.");
+          });
+        });
+
+        form?.addEventListener("submit", async function (event) {
+          event.preventDefault();
+          errorBox.hidden = true;
+
+          const email = emailInput.value.trim();
+          const password = pwInput.value;
+
+          if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+            errorBox.textContent = "Vui lòng nhập địa chỉ email hợp lệ.";
+            errorBox.hidden = false;
+            emailInput.focus();
+            return;
+          }
+          if (!password || password.length < 6) {
+            errorBox.textContent = "Mật khẩu phải có ít nhất 6 ký tự.";
+            errorBox.hidden = false;
+            pwInput.focus();
+            return;
+          }
+
+          const res = await G.auth.login(
+            email,
+            password,
+            rememberInput.checked
+          );
+          if (!res.ok) {
+            errorBox.textContent = res.message;
+            errorBox.hidden = false;
+            return;
+          }
+
+          G.toast(res.message);
+          setTimeout(() => {
+            window.location.href = "profile.html";
+          }, 500);
+        });
+      });
+    </script>
+  </body>
+</html>

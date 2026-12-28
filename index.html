@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Khám phá bàn phím cơ, chuột gaming, tai nghe và phụ kiện setup tại Gearbyte. Tìm kiếm và lựa chọn phụ kiện theo nhu cầu của bạn."
+      name="description"
+    />
+    <title>Phụ kiện công nghệ &amp; gaming | Gearbyte</title>
+    <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/vendor/tailadmin/tailadmin.css" rel="stylesheet" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <link href="assets/css/ui.css" rel="stylesheet" />
+    <link href="assets/css/background.css" rel="stylesheet" />
+    <script defer="" src="assets/js/data.js"></script>
+    <script defer="" src="assets/js/common.js"></script>
+    <script defer="" src="assets/js/auth.js"></script>
+    <script defer="" src="assets/js/shop.js"></script>
+    <script defer="" src="assets/js/ui.js"></script>
+  </head>
+  <body class="storefront" data-page="catalog">
+    <a class="skip-link" href="#main">Đến nội dung chính</a>
+    <svg
+      aria-hidden="true"
+      style="display: none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="6.5"></circle>
+        <path d="m16 16 4.5 4.5"></path>
+      </symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+        <circle cx="9" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"></path>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6"></path>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"></path>
+      </symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24">
+        <rect height="7" rx="1" width="7" x="3" y="3"></rect>
+        <rect height="7" rx="1" width="7" x="14" y="3"></rect>
+        <rect height="7" rx="1" width="7" x="3" y="14"></rect>
+        <rect height="7" rx="1" width="7" x="14" y="14"></rect>
+      </symbol>
+      <symbol id="i-box" viewBox="0 0 24 24">
+        <path
+          d="m12 3 9 5v9l-9 5-9-5V8l9-5Zm0 9 9-4M12 12 3 8m9 4v10M7.5 5.5l9 5"
+        ></path>
+      </symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24">
+        <path d="M3 5h11v12H3zm11 5h4l3 4v3h-7"></path>
+        <circle cx="6.5" cy="18" r="2"></circle>
+        <circle cx="17.5" cy="18" r="2"></circle>
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6l8-3Z"></path>
+        <path d="m8 12 3 3 5-6"></path>
+      </symbol>
+      <symbol id="i-headset" viewBox="0 0 24 24">
+        <path
+          d="M4 15v-3a8 8 0 0 1 16 0v3M4 13H2v6h4v-6H4Zm16 0h2v6h-4v-6h2Zm0 6c0 2-3 3-6 3"
+        ></path>
+      </symbol>
+      <symbol id="i-filter" viewBox="0 0 24 24">
+        <path d="M4 6h16M7 12h10m-7 6h4"></path>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16"></path>
+      </symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24">
+        <path d="m15 4 5 5-11 11H4v-5L15 4Zm-2 2 5 5"></path>
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"></path>
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="m7 12 3 3 7-7"></path>
+      </symbol>
+      <symbol id="i-orders" viewBox="0 0 24 24">
+        <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6"></path>
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"></path>
+      </symbol>
+    </svg>
+    <div class="top-strip">
+      <div class="container">
+        <span>Gear cho công việc. Chất cho cuộc chơi.</span
+        ><span>Miễn phí giao hàng cho đơn từ 1.500.000đ</span>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a aria-label="Gearbyte — Trang chủ" class="brand" href="trang-chu.html"
+          ><span aria-hidden="true" class="brand-mark">G</span
+          ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+        >
+        <form
+          action="index.html"
+          class="header-search"
+          method="get"
+          role="search"
+        >
+          <label class="sr-only" for="header-search-input"
+            >Tìm sản phẩm Gearbyte</label
+          ><input
+            id="header-search-input"
+            maxlength="100"
+            name="q"
+            placeholder="Tìm bàn phím, chuột, tai nghe…"
+            type="search"
+          /><button aria-label="Tìm sản phẩm" type="submit">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="10.5" cy="10.5" r="6.5"></circle>
+              <path d="m16 16 4.5 4.5"></path>
+            </svg>
+          </button>
+        </form>
+        <div class="header-actions">
+          <a
+            aria-label="Tài khoản thành viên"
+            class="account-link"
+            href="login.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="8" r="4"></circle>
+              <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path></svg
+            ><span>Tài khoản</span></a
+          ><a
+            aria-label="Giỏ hàng"
+            class="icon-btn header-cart"
+            href="gio-hang.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+              <circle cx="9" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle></svg
+            ><span class="cart-count" data-cart-count="">0</span></a
+          ><button
+            aria-controls="main-nav"
+            aria-expanded="false"
+            aria-label="Mở menu"
+            class="icon-btn menu-button"
+            id="menu-toggle"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M4 6h16M4 12h16M4 18h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="nav-shell">
+        <div class="container nav-row">
+          <nav aria-label="Điều hướng chính" class="main-nav" id="main-nav">
+            <a href="trang-chu.html">Trang chủ</a
+            ><a aria-current="page" class="active" href="index.html">Sản phẩm</a
+            ><a href="gioi-thieu.html">Giới thiệu</a
+            ><a href="tin-tuc.html">Tin tức</a><a href="hoi-dap.html">Hỏi đáp</a
+            ><a href="lien-he.html">Liên hệ</a>
+          </nav>
+          <a class="header-support" href="lien-he.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path
+                d="M4 15v-3a8 8 0 0 1 16 0v3M4 13H2v6h4v-6H4Zm16 0h2v6h-4v-6h2Zm0 6c0 2-3 3-6 3"
+              ></path>
+            </svg>
+            Tư vấn chọn gear</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="container" id="main">
+      <nav aria-label="Đường dẫn" class="breadcrumb">
+        <a href="trang-chu.html">Trang chủ</a>
+        <svg aria-hidden="true" class="icon"><use href="#i-chevron"></use></svg>
+        <span aria-current="page">Sản phẩm</span>
+      </nav>
+      <section aria-labelledby="catalog-title" class="catalog-intro">
+        <div>
+          <p class="eyebrow accent">GEARBYTE COLLECTION</p>
+          <h1 id="catalog-title">Tìm gear hợp chất bạn.</h1>
+          <p>
+            Bàn phím, chuột và những phụ kiện cho từng nhịp làm việc, từng trận
+            đấu.
+          </p>
+        </div>
+        <nav aria-label="Danh mục nhanh" class="category-shortcuts">
+          <a data-quick-category="all" href="index.html">Tất cả</a>
+          <a data-quick-category="keyboard" href="index.html?category=keyboard"
+            >Bàn phím</a
+          >
+          <a data-quick-category="mouse" href="index.html?category=mouse"
+            >Chuột</a
+          >
+          <a data-quick-category="audio" href="index.html?category=audio"
+            >Tai nghe</a
+          >
+          <a
+            data-quick-category="accessory"
+            href="index.html?category=accessory"
+            >Phụ kiện</a
+          >
+        </nav>
+      </section>
+
+      <button
+        aria-controls="filters"
+        aria-expanded="false"
+        class="btn mobile-filter-button"
+        id="filter-toggle"
+        type="button"
+      >
+        <svg aria-hidden="true" class="icon"><use href="#i-filter"></use></svg>
+        Bộ lọc sản phẩm
+      </button>
+      <div class="catalog-layout">
+        <aside aria-label="Bộ lọc sản phẩm" class="filter-panel" id="filters">
+          <form id="filter-form">
+            <div class="filter-section">
+              <fieldset>
+                <legend>DANH MỤC</legend>
+                <div class="filter-option">
+                  <label
+                    ><input name="category" type="checkbox" value="keyboard" />
+                    Bàn phím cơ</label
+                  >
+                  <small data-category-count="keyboard"></small>
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="category" type="checkbox" value="mouse" />
+                    Chuột gaming</label
+                  >
+                  <small data-category-count="mouse"></small>
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="category" type="checkbox" value="audio" /> Tai
+                    nghe &amp; âm thanh</label
+                  >
+                  <small data-category-count="audio"></small>
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input
+                      name="category"
+                      type="checkbox"
+                      value="controller"
+                    />
+                    Tay cầm</label
+                  >
+                  <small data-category-count="controller"></small>
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="category" type="checkbox" value="accessory" />
+                    Phụ kiện setup</label
+                  >
+                  <small data-category-count="accessory"></small>
+                </div>
+              </fieldset>
+            </div>
+            <div class="filter-section">
+              <fieldset>
+                <legend>THƯƠNG HIỆU</legend>
+                <div class="filter-option">
+                  <label
+                    ><input name="brand" type="checkbox" value="NOVA" />
+                    NOVA</label
+                  >
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="brand" type="checkbox" value="PULSE" />
+                    PULSE</label
+                  >
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="brand" type="checkbox" value="VORTEX" />
+                    VORTEX</label
+                  >
+                </div>
+                <div class="filter-option">
+                  <label
+                    ><input name="brand" type="checkbox" value="CORE" />
+                    CORE</label
+                  >
+                </div>
+              </fieldset>
+            </div>
+            <div class="filter-section">
+              <label class="field" for="price-filter">KHOẢNG GIÁ</label>
+              <select id="price-filter" name="price">
+                <option value="all">Tất cả mức giá</option>
+                <option value="under500">Dưới 500.000đ</option>
+                <option value="500to1500">500.000đ – 1.500.000đ</option>
+                <option value="over1500">Trên 1.500.000đ</option>
+              </select>
+            </div>
+            <div class="filter-section">
+              <label class="filter-option">
+                <span>Chỉ hiện hàng còn</span>
+                <input name="inStock" type="checkbox" value="1" />
+              </label>
+            </div>
+            <button class="btn-link" type="reset">Xóa tất cả bộ lọc</button>
+          </form>
+          <div class="filter-note">
+            <svg aria-hidden="true" class="icon">
+              <use href="#i-headset"></use>
+            </svg>
+            <strong>Chưa biết chọn gear nào?</strong>
+            <p>Xem thông số chi tiết để tìm sản phẩm phù hợp với góc setup.</p>
+          </div>
+        </aside>
+        <section aria-label="Danh sách sản phẩm">
+          <form class="catalog-toolbar" id="search-form" role="search">
+            <div class="search-field">
+              <svg aria-hidden="true" class="icon">
+                <use href="#i-search"></use>
+              </svg>
+              <label class="sr-only" for="search"
+                >Tìm tên, mã hoặc thương hiệu sản phẩm</label
+              >
+              <input
+                id="search"
+                maxlength="100"
+                name="q"
+                placeholder="Tìm tên, mã, thương hiệu sản phẩm..."
+                type="search"
+              />
+            </div>
+            <label class="sr-only" for="sort">Sắp xếp sản phẩm</label>
+            <select id="sort" name="sort">
+              <option value="featured">Sắp xếp: Nổi bật</option>
+              <option value="price-asc">Giá: Thấp đến cao</option>
+              <option value="price-desc">Giá: Cao đến thấp</option>
+              <option value="name">Tên: A đến Z</option>
+              <option value="newest">Mới nhất</option>
+            </select>
+            <button class="sr-only" type="submit">Tìm kiếm</button>
+          </form>
+          <div class="result-line">
+            <span aria-live="polite" id="result-count" role="status"></span>
+            <span>Được chọn cho góc setup của bạn</span>
+          </div>
+          <div class="product-grid" id="product-grid"></div>
+          <nav
+            aria-label="Phân trang sản phẩm"
+            class="pagination"
+            id="pagination"
+          ></nav>
+          <noscript>
+            <p>
+              Vui lòng bật JavaScript để xem dữ liệu sản phẩm của bản giao diện.
+            </p>
+          </noscript>
+        </section>
+      </div>
+      <div class="benefits">
+        <div class="benefit">
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-shield"></use>
+          </svg>
+          <div>
+            <strong>An tâm lựa chọn</strong>
+            <span>Thông số rõ ràng cho từng sản phẩm</span>
+          </div>
+        </div>
+        <div class="benefit">
+          <svg aria-hidden="true" class="icon"><use href="#i-truck"></use></svg>
+          <div>
+            <strong>Giao hàng toàn quốc</strong>
+            <span>Đóng gói cẩn thận, nhận hàng tiện lợi</span>
+          </div>
+        </div>
+        <div class="benefit">
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-headset"></use>
+          </svg>
+          <div>
+            <strong>Đồng hành cùng setup</strong>
+            <span>Từ làm việc đến giải trí mỗi ngày</span>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="store-footer-grid">
+          <div class="footer-intro">
+            <a
+              aria-label="Gearbyte — Trang chủ"
+              class="brand"
+              href="trang-chu.html"
+              ><span aria-hidden="true" class="brand-mark">G</span
+              ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+            >
+            <p>
+              Phụ kiện cho công việc.<br />Gear cho những trận đấu.<br />Một góc
+              setup mang chất riêng của bạn.
+            </p>
+            <span class="footer-tagline">GEAR UP. MAKE IT YOURS.</span>
+          </div>
+          <div class="footer-column">
+            <h2>Khám phá</h2>
+            <a href="index.html?category=keyboard">Bàn phím cơ</a
+            ><a href="index.html?category=mouse">Chuột gaming</a
+            ><a href="index.html?category=audio">Tai nghe &amp; âm thanh</a
+            ><a href="index.html?category=accessory">Phụ kiện setup</a>
+          </div>
+          <div class="footer-column">
+            <h2>Gearbyte &amp; bạn</h2>
+            <a href="gioi-thieu.html">Về Gearbyte</a
+            ><a href="tin-tuc.html">Góc công nghệ</a
+            ><a href="hoi-dap.html">Câu hỏi thường gặp</a
+            ><a href="lien-he.html">Liên hệ hỗ trợ</a>
+          </div>
+          <div class="footer-column footer-contact">
+            <h2>Luôn sẵn sàng hỗ trợ</h2>
+            <a class="footer-phone" href="tel:0909123456">0909 123 456</a>
+            <p>08:30 – 21:00, mỗi ngày</p>
+            <p>268 Lý Thường Kiệt, Quận 10,<br />TP. Hồ Chí Minh</p>
+            <a href="profile.html">Tài khoản của bạn</a
+            ><a href="admin/products.html">Không gian quản trị</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Gearbyte. Website đồ án.</span
+          ><span>Phụ kiện công nghệ &amp; gaming.</span>
+        </div>
+      </div>
+    </footer>
+    <div
+      aria-live="polite"
+      class="toast"
+      hidden=""
+      id="toast"
+      role="status"
+    ></div>
+  </body>
+</html>
