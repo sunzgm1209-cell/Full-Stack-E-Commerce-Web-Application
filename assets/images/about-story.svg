@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 450" role="img" aria-label="Góc setup Gearbyte với màn hình, bàn phím và phụ kiện công nghệ">
+  <rect width="640" height="450" rx="20" fill="#f1f3f6"/>
+  <rect x="58" y="48" width="524" height="290" rx="12" fill="#e8ecf1"/>
+  <path d="M320 48v290M58 190h524" stroke="#dce2e9" stroke-width="2"/>
+  <ellipse cx="320" cy="366" rx="250" ry="17" fill="#d9dfe7"/>
+  <rect x="68" y="329" width="504" height="19" rx="5" fill="#c9a385"/>
+  <path d="M92 348v76m455-76v76" stroke="#424c5b" stroke-width="12"/>
+  <rect x="166" y="101" width="308" height="194" rx="11" fill="#303a49"/>
+  <rect x="178" y="113" width="284" height="166" rx="4" fill="#202936"/>
+  <path d="m208 248 55-81 48 40 53-58 69 99" stroke="#35475a" stroke-width="16" fill="none"/>
+  <circle cx="400" cy="143" r="12" fill="#cc5834"/>
+  <path d="m294 295-7 30h66l-7-30" fill="#8491a3"/>
+  <rect x="268" y="323" width="104" height="7" rx="3" fill="#526073"/>
+  <rect x="170" y="316" width="218" height="43" rx="5" fill="#3d4858"/>
+  <g fill="#edece7"><path d="M181 325h192v7H181zm0 12h192v7H181zm0 12h192v7H181z"/></g>
+  <path d="M184 324h13v9h-13zm158 12h24v9h-24z" fill="#df6c42"/>
+  <rect x="408" y="311" width="47" height="23" rx="11" fill="#3d4858"/>
+  <path d="M431 311v9" stroke="#df6c42" stroke-width="3"/>
+  <rect x="96" y="254" width="40" height="75" rx="6" fill="#465365"/>
+  <circle cx="116" cy="275" r="9" fill="#243042"/><circle cx="116" cy="305" r="13" fill="#263344"/>
+  <rect x="503" y="275" width="29" height="54" rx="7" fill="#c6ced8"/>
+  <path d="M518 278v-28m0 9-15-15m15 7 12-15" stroke="#788e7c" stroke-width="7" stroke-linecap="round"/>
+  <text x="320" y="405" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#778496">GEARBYTE / YOUR SPACE</text>
+</svg>

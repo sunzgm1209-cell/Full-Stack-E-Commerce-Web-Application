@@ -1,0 +1,7 @@
+/* PHẦN BACKGROUND — dành cho thành viên phụ trách giao diện nền.
+ * File được nạp sau CSS bố cục ở tất cả các trang.
+ * Có thể thêm màu nền, ảnh nền, gradient tại đây.
+ * Các điểm móc: body, .site-header, .catalog-hero, .product-visual,
+ * .product-card, .panel, .site-footer, .admin-sidebar, .admin-main.
+ * CSS TailAdmin giữ giao diện mặc định của template miễn phí.
+ */
