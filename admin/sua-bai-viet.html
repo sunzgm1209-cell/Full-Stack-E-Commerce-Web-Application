@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <meta
+      content="Chỉnh sửa bài viết, tin tức trên hệ thống quản trị Gearbyte."
+      name="description"
+    />
+    <meta content="noindex, nofollow" name="robots" />
+    <title>Sửa bài viết | Gearbyte</title>
+    <link href="../assets/images/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="../assets/vendor/tailadmin/tailadmin.css" rel="stylesheet" />
+    <link href="../assets/css/style.css" rel="stylesheet" />
+    <link href="../assets/css/admin.css" rel="stylesheet" />
+    <link href="../assets/css/ui.css" rel="stylesheet" />
+    <link href="../assets/css/background.css" rel="stylesheet" />
+    <script defer="" src="../assets/js/data.js"></script>
+    <script defer="" src="../assets/js/common.js"></script>
+    <script defer="" src="../assets/js/auth.js"></script>
+    <script defer="" src="../assets/js/admin.js"></script>
+    <script defer="" src="../assets/js/admin-tin-tuc-binh-luan.js"></script>
+    <script defer="" src="../assets/js/ui.js"></script>
+  </head>
+  <body class="admin-page" data-page="news-edit">
+    <a class="skip-link" href="#main">Đến nội dung chính</a>
+    <svg
+      aria-hidden="true"
+      style="display: none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-cart" viewBox="0 0 24 24">
+        <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+        <circle cx="9" cy="20" r="1"></circle>
+        <circle cx="18" cy="20" r="1"></circle>
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M4 20c1.8-3.6 5-5 8-5s6.2 1.4 8 5"></path>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15m-6-6 6 6-6 6"></path>
+      </symbol>
+      <symbol id="i-chevron" viewBox="0 0 24 24">
+        <path d="m9 5 7 7-7 7"></path>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m6 6 12 12M18 6 6 18"></path>
+      </symbol>
+      <symbol id="i-box" viewBox="0 0 24 24">
+        <path
+          d="m12 3 9 5v9l-9 5-9-5V8l9-5Zm0 9 9-4M12 12 3 8m9 4v10M7.5 5.5l9 5"
+        ></path>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 4v16M4 12h16"></path>
+      </symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24">
+        <path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z"></path>
+        <circle cx="12" cy="12" r="3"></circle>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="m7 12 3 3 7-7"></path>
+      </symbol>
+      <symbol id="i-orders" viewBox="0 0 24 24">
+        <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6"></path>
+      </symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24">
+        <path d="M12 16V3m-5 5 5-5 5 5M4 16v5h16v-5"></path>
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9"></circle>
+        <path d="M12 11v5M12 8h.01"></path>
+      </symbol>
+      <symbol id="i-faq" viewBox="0 0 24 24">
+        <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"></path>
+        <path
+          d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01"
+        ></path>
+      </symbol>
+      <symbol id="i-list" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 12h16M4 18h10"></path>
+      </symbol>
+      <symbol id="i-news" viewBox="0 0 24 24">
+        <rect height="18" rx="2" width="16" x="4" y="3"></rect>
+        <path d="M8 7h8M8 11h8M8 15h5"></path>
+      </symbol>
+      <symbol id="i-comment" viewBox="0 0 24 24">
+        <path
+          d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"
+        ></path>
+      </symbol>
+    </svg>
+    <aside
+      aria-label="Điều hướng quản trị"
+      class="admin-sidebar"
+      id="admin-sidebar"
+    >
+      <div class="admin-logo">
+        <a
+          aria-label="Gearbyte — Trang chủ"
+          class="brand"
+          href="../trang-chu.html"
+          ><span aria-hidden="true" class="brand-mark">G</span
+          ><span>GEARBYTE<span class="brand-dot">.</span></span></a
+        ><span class="admin-brand-caption">QUẢN TRỊ CỬA HÀNG</span>
+      </div>
+      <div class="admin-nav-scroll">
+        <p class="sidebar-section-label">VẬN HÀNH</p>
+        <nav aria-label="Vận hành" class="admin-navigation">
+          <a class="menu-item menu-item-inactive" href="products.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path
+                d="m12 3 9 5v9l-9 5-9-5V8l9-5Zm0 9 9-4M12 12 3 8m9 4v10M7.5 5.5l9 5"
+              ></path></svg
+            ><span>Sản phẩm</span></a
+          ><a class="menu-item menu-item-inactive" href="orders.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Zm3 5h6m-6 4h6"></path></svg
+            ><span>Đơn hàng</span></a
+          ><a class="menu-item menu-item-inactive" href="carts.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M2 3h3l2.5 12h11l2-8H6"></path>
+              <circle cx="9" cy="20" r="1"></circle>
+              <circle cx="18" cy="20" r="1"></circle></svg
+            ><span>Giỏ hàng</span></a
+          ><a class="menu-item menu-item-inactive" href="users.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="9" cy="8" r="3"></circle>
+              <path
+                d="M2 21v-2a7 7 0 0 1 14 0v2m2-16a3 3 0 0 1 0 6m2 10v-2a6 6 0 0 0-3-5"
+              ></path></svg
+            ><span>Người dùng</span></a
+          >
+        </nav>
+        <p class="sidebar-section-label">NỘI DUNG</p>
+        <nav aria-label="Nội dung" class="admin-navigation">
+          <a
+            aria-current="page"
+            class="menu-item menu-item-active active"
+            href="quan-ly-tin-tuc.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <rect height="18" rx="3" width="18" x="3" y="3"></rect>
+              <path d="M7 8h10M7 12h10M7 16h6"></path></svg
+            ><span>Bài viết</span></a
+          ><a class="menu-item menu-item-inactive" href="quan-ly-binh-luan.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <path d="M21 11a9 9 0 0 1-9 9H4l1-4a9 9 0 1 1 16-5Z"></path>
+              <path d="M8 9h8m-8 4h5"></path></svg
+            ><span>Bình luận</span></a
+          ><a class="menu-item menu-item-inactive" href="about.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 11v6m0-10h.01"></path></svg
+            ><span>Trang giới thiệu</span></a
+          ><a class="menu-item menu-item-inactive" href="faqs.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M9 9a3 3 0 1 1 4 3c-.8.5-1 1-1 2m0 3h.01"></path></svg
+            ><span>Hỏi đáp</span></a
+          ><a class="menu-item menu-item-inactive" href="faq-categories.html"
+            ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+              <rect height="7" rx="1" width="7" x="3" y="3"></rect>
+              <rect height="7" rx="1" width="7" x="14" y="3"></rect>
+              <rect height="7" rx="1" width="7" x="3" y="14"></rect>
+              <rect height="7" rx="1" width="7" x="14" y="14"></rect></svg
+            ><span>Danh mục hỏi đáp</span></a
+          >
+        </nav>
+      </div>
+      <div class="sidebar-bottom">
+        <a class="store-return" href="../trang-chu.html"
+          ><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+            <path
+              d="m12 3 9 5v9l-9 5-9-5V8l9-5Zm0 9 9-4M12 12 3 8m9 4v10M7.5 5.5l9 5"
+            ></path>
+          </svg>
+          Xem cửa hàng</a
+        ><span>Gearbyte · TailAdmin Free</span>
+      </div>
+    </aside>
+    <div class="admin-workspace">
+      <header class="admin-header">
+        <div class="flex">
+          <button
+            aria-controls="admin-sidebar"
+            aria-expanded="false"
+            aria-label="Mở menu quản trị"
+            class="icon-btn"
+            id="admin-menu-toggle"
+            type="button"
+          >
+            <svg aria-hidden="true" class="icon">
+              <use href="#i-menu"></use>
+            </svg>
+          </button>
+          <span class="admin-header-title">Không gian quản trị</span>
+        </div>
+        <div class="flex">
+          <span class="pill">Bản giao diện</span>
+          <span aria-hidden="true" class="admin-avatar">AD</span>
+          <span class="small admin-user">Quản trị viên</span>
+        </div>
+      </header>
+      <main class="admin-main" id="main">
+        <nav aria-label="Đường dẫn" class="breadcrumb">
+          <a href="../trang-chu.html">Gearbyte</a>
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-chevron"></use>
+          </svg>
+          <a href="quan-ly-tin-tuc.html">Quản lý tin tức</a>
+          <svg aria-hidden="true" class="icon">
+            <use href="#i-chevron"></use>
+          </svg>
+          <span aria-current="page">Sửa bài viết</span>
+        </nav>
+        <div class="admin-page-heading">
+          <div>
+            <h1>Sửa bài viết</h1>
+            <p class="muted">
+              Cập nhật nội dung, thông tin SEO và trạng thái hiển thị bài viết.
+            </p>
+          </div>
+          <a class="btn" href="quan-ly-tin-tuc.html">
+            <svg aria-hidden="true" class="icon">
+              <use href="#i-list"></use>
+            </svg>
+            Danh sách bài viết
+          </a>
+        </div>
+        <p class="demo-note" role="status">
+          Dữ liệu minh họa · Thay đổi được lưu trên trình duyệt này.
+        </p>
+        <form
+          action="#"
+          class="validate-news-form"
+          enctype="multipart/form-data"
+          id="news-editor-form"
+          method="post"
+          novalidate=""
+        >
+          <div class="admin-form-layout">
+            <!-- Cột trái: nội dung + SEO -->
+            <div class="stack">
+              <section aria-labelledby="content-title" class="panel">
+                <h2 class="panel-title" id="content-title">
+                  Nội dung bài viết
+                </h2>
+                <div class="stack">
+                  <div class="field">
+                    <label for="tieu-de"
+                      >Tiêu đề <span class="req">*</span></label
+                    >
+                    <input
+                      data-label="Tiêu đề"
+                      data-min="10"
+                      id="tieu-de"
+                      maxlength="200"
+                      minlength="10"
+                      name="tieu-de"
+                      placeholder="Nhập tiêu đề bài viết"
+                      required=""
+                      type="text"
+                      value="Top 10 gaming gear đáng mua nhất cuối năm 2026"
+                    />
+                    <small class="field-hint">Từ 10 đến 200 ký tự.</small>
+                    <small class="field-error"></small>
+                  </div>
+                  <div class="field">
+                    <label for="slug"
+                      >Đường dẫn (slug) <span class="req">*</span></label
+                    >
+                    <input
+                      data-label="Đường dẫn (slug)"
+                      id="slug"
+                      maxlength="200"
+                      name="slug"
+                      pattern="[a-z0-9]+(-[a-z0-9]+)*"
+                      placeholder="vi-du-duong-dan-bai-viet"
+                      required=""
+                      type="text"
+                      value="top-10-gaming-gear-2026"
+                    />
+                    <small class="field-hint"
+                      >Chỉ gồm chữ thường không dấu, số và dấu gạch
+                      ngang.</small
+                    >
+                    <small class="field-error"></small>
+                  </div>
+                  <div class="field">
+                    <label for="tom-tat"
+                      >Tóm tắt <span class="req">*</span></label
+                    >
+                    <textarea
+                      data-label="Tóm tắt"
+                      id="tom-tat"
+                      maxlength="300"
+                      name="tom-tat"
+                      placeholder="Đoạn mô tả ngắn hiển thị ở trang danh sách"
+                      required=""
+                      rows="3"
+                    >
+Tổng hợp những bàn phím, chuột, tai nghe và màn hình gaming có hiệu năng tốt nhất trong tầm giá.</textarea
+                    >
+                    <small class="field-error"></small>
+                  </div>
+                  <div class="field">
+                    <label for="noi-dung"
+                      >Nội dung <span class="req">*</span></label
+                    >
+                    <div
+                      aria-label="Định dạng văn bản"
+                      class="editor-toolbar"
+                      role="toolbar"
+                    >
+                      <button data-tag="b" type="button"><b>B</b></button>
+                      <button data-tag="i" type="button"><i>I</i></button>
+                      <button data-tag="u" type="button"><u>U</u></button>
+                      <button data-tag="h2" type="button">H2</button>
+                      <button data-tag="h3" type="button">H3</button>
+                      <button data-tag="ul" type="button">Danh sách</button>
+                      <button data-tag="blockquote" type="button">
+                        Trích dẫn
+                      </button>
+                      <button data-tag="a" type="button">Liên kết</button>
+                      <button data-tag="img" type="button">Chèn ảnh</button>
+                    </div>
+                    <textarea
+                      data-label="Nội dung"
+                      data-min="50"
+                      id="noi-dung"
+                      minlength="50"
+                      name="noi-dung"
+                      placeholder="Nhập nội dung bài viết..."
+                      required=""
+                      rows="14"
+                    >
+&lt;h2&gt;1. Bàn phím cơ&lt;/h2&gt;
+&lt;p&gt;Bàn phím cơ layout 75% đang là xu hướng nhờ sự cân bằng giữa kích thước gọn gàng và đầy đủ phím chức năng...&lt;/p&gt;
+
+&lt;h2&gt;2. Chuột gaming&lt;/h2&gt;
+&lt;p&gt;Xu hướng chuột siêu nhẹ dưới 60g tiếp tục thống trị, đặc biệt với game thủ FPS...&lt;/p&gt;</textarea
+                    >
+                    <small class="field-error"></small>
+                  </div>
+                </div>
+              </section>
+              <section aria-labelledby="seo-title" class="panel">
+                <h2 class="panel-title" id="seo-title">Tối ưu SEO</h2>
+                <div class="stack">
+                  <div class="field">
+                    <label for="meta-title">Tiêu đề SEO (meta title)</label>
+                    <input
+                      id="meta-title"
+                      maxlength="70"
+                      name="meta-title"
+                      placeholder="Tối đa 70 ký tự"
+                      type="text"
+                      value="Top 10 gaming gear đáng mua nhất cuối năm 2026"
+                    />
+                  </div>
+                  <div class="field">
+                    <label for="meta-desc">Mô tả SEO (meta description)</label>
+                    <textarea
+                      id="meta-desc"
+                      maxlength="160"
+                      name="meta-desc"
+                      placeholder="Tối đa 160 ký tự"
+                      rows="3"
+                    >
+Tổng hợp những bàn phím, chuột, tai nghe và màn hình gaming có hiệu năng tốt nhất trong tầm giá.</textarea
+                    >
+                  </div>
+                  <div class="field">
+                    <label for="tu-khoa">Từ khoá (keywords)</label>
+                    <input
+                      id="tu-khoa"
+                      maxlength="255"
+                      name="tu-khoa"
+                      placeholder="Cách nhau bằng dấu phẩy, ví dụ: bàn phím cơ, chuột gaming"
+                      type="text"
+                      value="gaming gear, bàn phím cơ, chuột gaming, màn hình"
+                    />
+                  </div>
+                  <div>
+                    <span class="field-hint" style="margin-bottom: 6px"
+                      >Xem trước trên Google</span
+                    >
+                    <div class="seo-preview">
+                      <p class="seo-title" id="seo-preview-title">
+                        Top 10 gaming gear đáng mua nhất cuối năm 2026 |
+                        Gearbyte
+                      </p>
+                      <p class="seo-url" id="seo-preview-url">
+                        gearbyte.vn/tin-tuc/top-10-gaming-gear-2026
+                      </p>
+                      <p id="seo-preview-desc">
+                        Tổng hợp những bàn phím, chuột, tai nghe và màn hình
+                        gaming có hiệu năng tốt nhất trong tầm giá.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+            <!-- Cột phải: xuất bản, danh mục, ảnh -->
+            <div class="stack">
+              <section aria-labelledby="publish-title" class="panel">
+                <h2 class="panel-title" id="publish-title">Xuất bản</h2>
+                <div class="stack">
+                  <div class="field">
+                    <label for="trang-thai">Trạng thái</label>
+                    <select id="trang-thai" name="trang-thai">
+                      <option value="nhap">Bản nháp</option>
+                      <option selected="" value="da-dang">Đăng ngay</option>
+                      <option value="hen-gio">Hẹn giờ đăng</option>
+                      <option value="an">Ẩn</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="ngay-dang">Ngày đăng</label>
+                    <input
+                      id="ngay-dang"
+                      name="ngay-dang"
+                      type="datetime-local"
+                      value="2026-11-15T09:00"
+                    />
+                  </div>
+                  <label class="checkbox-row" for="noi-bat">
+                    <input
+                      checked=""
+                      id="noi-bat"
+                      name="noi-bat"
+                      type="checkbox"
+                      value="1"
+                    />
+                    <span>Đặt làm bài nổi bật</span>
+                  </label>
+                  <label class="checkbox-row" for="cho-binh-luan">
+                    <input
+                      checked=""
+                      id="cho-binh-luan"
+                      name="cho-binh-luan"
+                      type="checkbox"
+                      value="1"
+                    />
+                    <span>Cho phép bình luận</span>
+                  </label>
+                  <div class="stack-actions">
+                    <button
+                      class="btn btn-primary"
+                      name="action"
+                      type="submit"
+                      value="luu"
+                    >
+                      <svg aria-hidden="true" class="icon">
+                        <use href="#i-check"></use>
+                      </svg>
+                      Cập nhật bài viết
+                    </button>
+                    <a class="btn" href="../bai-viet.html">
+                      <svg aria-hidden="true" class="icon">
+                        <use href="#i-eye"></use>
+                      </svg>
+                      Xem trước
+                    </a>
+                    <a class="btn" href="quan-ly-tin-tuc.html">Huỷ</a>
+                  </div>
+                </div>
+              </section>
+              <section aria-labelledby="cat-title" class="panel">
+                <h2 class="panel-title" id="cat-title">
+                  Danh mục &amp; tác giả
+                </h2>
+                <div class="stack">
+                  <div class="field">
+                    <label for="danh-muc"
+                      >Danh mục <span class="req">*</span></label
+                    >
+                    <select
+                      data-label="Danh mục"
+                      id="danh-muc"
+                      name="danh-muc"
+                      required=""
+                    >
+                      <option value="">-- Chọn danh mục --</option>
+                      <option value="tin-moi">Tin mới</option>
+                      <option selected="" value="danh-gia">Đánh giá</option>
+                      <option value="huong-dan">Hướng dẫn</option>
+                      <option value="khuyen-mai">Khuyến mãi</option>
+                      <option value="esports">Esports</option>
+                    </select>
+                    <small class="field-error"></small>
+                  </div>
+                  <div class="field">
+                    <label for="tac-gia">Tác giả</label>
+                    <input
+                      id="tac-gia"
+                      maxlength="100"
+                      name="tac-gia"
+                      type="text"
+                      value="Admin"
+                    />
+                  </div>
+                </div>
+              </section>
+              <section aria-labelledby="thumb-title" class="panel">
+                <h2 class="panel-title" id="thumb-title">Ảnh đại diện</h2>
+                <div class="upload-preview" id="news-thumb-preview">
+                  <img
+                    alt="Ảnh đại diện hiện tại"
+                    height="180"
+                    src="../assets/images/news-1.svg"
+                    width="240"
+                  />
+                </div>
+                <div class="field">
+                  <label for="anh-dai-dien">Thay đổi ảnh đại diện</label>
+                  <input
+                    accept="image/png, image/jpeg, image/webp"
+                    id="anh-dai-dien"
+                    name="anh-dai-dien"
+                    type="file"
+                  />
+                  <small class="field-hint">JPG, PNG, WEBP – tối đa 2MB.</small>
+                  <small class="field-error"></small>
+                </div>
+                <div class="field">
+                  <label for="alt-anh">Mô tả ảnh (alt)</label>
+                  <input
+                    id="alt-anh"
+                    maxlength="150"
+                    name="alt-anh"
+                    type="text"
+                    value="Bộ gaming gear gồm bàn phím, chuột, tai nghe và màn hình"
+                  />
+                </div>
+              </section>
+            </div>
+          </div>
+        </form>
+        <footer class="admin-footer">
+          © 2026 Gearbyte · BTL Lập trình Web · Khu vực quản trị
+        </footer>
+      </main>
+    </div>
+    <div
+      aria-live="polite"
+      class="toast"
+      hidden=""
+      id="toast"
+      role="status"
+    ></div>
+  </body>
+</html>
