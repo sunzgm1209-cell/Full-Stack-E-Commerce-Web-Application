@@ -1,0 +1,5 @@
+/* Dành cho thành viên phụ trách background.
+ * File được nạp sau cùng; có thể bổ sung nền trang, ảnh nền hoặc gradient.
+ * Các hook: body, .page-heading, .panel, .account-sidebar, .admin-main.
+ * Hiện chỉ dùng các bề mặt trung tính để kiểm tra giao diện.
+ */
